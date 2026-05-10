@@ -1,0 +1,205 @@
+/* BASE */
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  text-align: center;
+  padding: 20px;
+  color: white;
+  position: relative;
+}
+
+.admin-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: #00bcd4;
+  color: white;
+}
+
+/* SUBTITULO */
+.subtitulo {
+  text-align: center;
+  color: #555;
+  margin: 10px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* SECCIONES */
+section {
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* GRID MENU */
+.categoria div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+/* CARD PRODUCTO */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  animation: fadeUp 0.4s ease;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-icon {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.desc {
+  font-size: 13px;
+  color: gray;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.precio {
+  font-weight: bold;
+  color: #ff5722;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PEDIDO */
+.pedido-container {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.total {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ff5722;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ESTADO CENTRADO */
+#estado:not(.hidden) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.estado-container {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ADMIN CENTRADO */
+#admin:not(.hidden) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+#admin .estado-container {
+  max-width: 500px;
+}
+
+/* LISTA ADMIN */
+#listaPedidos li {
+  background: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BOTÓN ELIMINAR */
+.btn-eliminar {
+  background: #f44336;
+  color: white;
+  margin-left: 5px;
+}
+
+.btn-eliminar:hover {
+  background: #d32f2f;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
